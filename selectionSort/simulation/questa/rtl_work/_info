@@ -1,0 +1,99 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/User/Desktop/selectionSort/simulation/questa
+vcu
+Z1 !s110 1747497265
+!i10b 1
+!s100 h;@<C912S:VJo3O3@]95d1
+Inel_a7?CNK^0bnoCXLz9S2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1747487081
+8C:/Users/User/Desktop/selectionSort/cu.v
+FC:/Users/User/Desktop/selectionSort/cu.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1747497265.000000
+!s107 C:/Users/User/Desktop/selectionSort/cu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/selectionSort|C:/Users/User/Desktop/selectionSort/cu.v|
+!i113 1
+Z5 o-vlog01compat -work work
+Z6 !s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/selectionSort
+Z7 tCvgOpt 0
+vdatapath
+Z8 !s110 1747497266
+!i10b 1
+!s100 29XlO``[3hX8b5C@c>PJh2
+Ik=lT6>VWaj^h__2?U8^PW0
+R2
+R0
+w1747487061
+8C:/Users/User/Desktop/selectionSort/datapath.v
+FC:/Users/User/Desktop/selectionSort/datapath.v
+L0 1
+R3
+r1
+!s85 0
+31
+Z9 !s108 1747497266.000000
+!s107 C:/Users/User/Desktop/selectionSort/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/selectionSort|C:/Users/User/Desktop/selectionSort/datapath.v|
+!i113 1
+R5
+R6
+R7
+vselectionSort
+R1
+!i10b 1
+!s100 b@65:HJO<4YlBz4bh?zNc0
+IC?C7M6RZ6jJh9L>^5W4MY1
+R2
+R0
+w1747487099
+8C:/Users/User/Desktop/selectionSort/selectionSort.v
+FC:/Users/User/Desktop/selectionSort/selectionSort.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/User/Desktop/selectionSort/selectionSort.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/selectionSort|C:/Users/User/Desktop/selectionSort/selectionSort.v|
+!i113 1
+R5
+R6
+R7
+nselection@sort
+vtestbench
+R8
+!i10b 1
+!s100 iBU]U<e76W97Sj0DAE4VJ0
+IU^XhGVNkmfPIQoPVoZnc10
+R2
+R0
+w1747496436
+8C:/Users/User/Desktop/selectionSort/testbench.v
+FC:/Users/User/Desktop/selectionSort/testbench.v
+L0 2
+R3
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/User/Desktop/selectionSort/testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/selectionSort|C:/Users/User/Desktop/selectionSort/testbench.v|
+!i113 1
+R5
+R6
+R7

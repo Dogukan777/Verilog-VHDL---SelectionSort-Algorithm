@@ -1,0 +1,17 @@
+
+`timescale 1ns/1ns
+module testbench ();
+	reg CLK;
+	integer i;
+	mips mips1(CLK);
+	
+initial begin
+	
+	#10 CLK=1'b1;
+	#10 CLK=1'b0;
+	
+end
+	
+
+	
+endmodule 
